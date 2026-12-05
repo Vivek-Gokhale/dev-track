@@ -88,3 +88,5 @@ $env:DB_ENGINE = "sqlite"
 python manage.py test
 Remove-Item Env:DB_ENGINE
 ```
+
+<img width="846" height="215" alt="image" src="https://github.com/user-attachments/assets/63ac1c3e-332d-44a7-b52d-427878829612" />
